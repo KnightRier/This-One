@@ -1,0 +1,38 @@
+{
+  "slug": "2026-12-10-power-strip-recalls-overloaded-grow-light-apartment-setup",
+  "date": "2026-12-10",
+  "title": "Three Amazon Power Strips Recalled in Under a Year, Same Flaw Each Time — It's the Exact One an Apartment Grow Setup Overloads",
+  "intro": "In the span of about three months spread across this past winter and spring, the Consumer Product Safety Commission recalled three different brands of power strip sold on Amazon — and in two of the three cases, the hazard was the same underlying defect. ANNQUAN-brand strips, models EX-D112-05 and EX-D106-25, were recalled December 18, 2025 (recall 26-161) after about 11,200 units sold on Amazon from December 2023 through October 2025; CPSC found they lacked supplementary overcurrent protection, meaning overloading one can start a fire, and the company had received seven reports of units blowing a fuse. CCCEI-brand strips from seller Middle Way Electronics got a CPSC stop-use warning on March 5, 2026 and a recall on March 26, 2026, covering roughly 5,543 units sold on Amazon from April 2024 through January 2026, for the identical defect — no supplementary overcurrent protection — after two reports of strips sparking and melting. The third, HEZI-brand strips recalled January 15, 2026 (recall 26-194, about 1,320 units sold on Amazon, eBay, Kmart, and Sears), had a different but related flaw: an ungrounded metal enclosure that creates an electrocution risk. None of these were marketed as grow equipment — they're generic multi-outlet strips — but a generic multi-outlet strip bought cheap on Amazon is exactly what a lot of apartment hydroponic and grow-light setups run everything through.",
+  "sections": [
+    {
+      "heading": "Why a string of power-strip recalls is actually a grow-tent story",
+      "body": "A small apartment grow setup tends to accumulate load on one outlet fast: an LED grow light panel, a seedling heat mat, a humidifier, an air pump, maybe a small reservoir pump or an inline fan, all plugged into whatever strip was cheapest on Amazon when the setup was built one piece at a time. Individually each draws a modest amount of current, but added together on a single strip they can pull enough sustained current to matter — and \"supplementary overcurrent protection\" (the thing CPSC says both ANNQUAN and CCCEI strips lacked) is specifically the safeguard that's supposed to cut power before that cumulative draw overheats the strip's internal wiring and starts a fire. A no-name strip without that protection doesn't announce the gap on the packaging; it just keeps passing current. The grounding defect in the HEZI recall matters for the same kind of setup for a different reason — grow tents and reservoirs mean humidity and occasional water contact near electrical connections, and an ungrounded metal enclosure turns a splash or a damp hand into a real shock hazard rather than a nuisance trip.",
+      "products": []
+    },
+    {
+      "heading": "What to actually check on the strip you're already using",
+      "body": "None of these three recalled brands may be the one in your grow space, but the pattern is the point: a generic, bargain multi-outlet strip from a seller you don't recognize is a real fire and shock category, not a hypothetical one, and CPSC has confirmed three separate instances of it in under a year. The fix isn't exotic — look for a strip that's actually UL 1363-listed (the Underwriters Laboratories category for relocatable power taps) or ETL-marked, has a visible reset/circuit-breaker button, and states a maximum amperage or wattage load on the label, then add up what your grow light, heat mat, humidifier, and pumps actually draw in watts and keep it well under that number. A grounded 3-prong strip from an established electronics brand costs a few dollars more than the unbranded version with the same outlet count, and that few dollars is the overcurrent protection and grounding the recalled strips didn't have.",
+      "products": [
+        {
+          "name": "APC Surge Protector Power Strip",
+          "blurb": "A UL 1363/1449-listed grounded power strip with built-in overcurrent protection and a resettable circuit breaker — the category of safeguard CPSC found missing in two of the three recalled strips.",
+          "priceNote": "Price varies by outlet count and joule rating; check current listings on Amazon.",
+          "searchQuery": "APC surge protector power strip"
+        }
+      ]
+    },
+    {
+      "heading": "Don't solve overload by daisy-chaining strips",
+      "body": "UL's own guidance on power strips explicitly warns against plugging a surge protector or power strip into another power strip or extension cord — which is a common workaround once a grow setup outgrows one strip's outlet count, and it defeats whatever protection either strip actually has. If a single grow tent or shelf setup is drawing more than one strip can handle, the better fix is a single heavier-duty, grounded multi-outlet timer rated for the combined load, used directly from a wall outlet, rather than chaining two consumer strips together to get more sockets.",
+      "products": [
+        {
+          "name": "BN-LINK Heavy Duty Digital Programmable Timer",
+          "blurb": "A grounded, higher-amperage multi-outlet timer commonly used to run grow lights on a schedule — sized for running light and heat loads directly rather than stacking strips to add outlets.",
+          "priceNote": "Check current pricing and amperage rating on Amazon before matching it to your setup's total load.",
+          "searchQuery": "BN-LINK heavy duty digital timer"
+        }
+      ]
+    }
+  ],
+  "conclusion": "If you're running a grow light, a heat mat, and a humidifier or pump off the same strip you grabbed because it was cheap and had enough outlets, it's worth five minutes to check it: look for a UL or ETL mark, a stated amperage rating, and a visible breaker button, and compare that rating against what your gear actually draws. None of the three recalled brands here were marketed for hydroponics or grow tents, which is exactly why a grower could own one without ever connecting it to the recall notice — the hazard isn't specific to the niche, but the way apartment grow setups load up a single strip with multiple electrical devices in a small space makes it one of the categories most likely to find out the hard way."
+}
