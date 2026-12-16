@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-16-ces-2027-myco-loop-countertop-mushroom-appliance-apartment-kits",
+  "date": "2026-12-16",
+  "title": "CES Just Named a Countertop Appliance That Grows Mushrooms From Your Food Scraps — Here's What Actually Ships Today",
+  "intro": "The Consumer Technology Association named its CES 2027 Innovation Award honorees on November 9, and tucked into the Food Tech category is MYCO-LOOP, a countertop device submitted by OREV and South Korea's Hanseo University that grows edible mushrooms using the kitchen scraps a household would otherwise throw out as the growing medium. It's a genuinely apartment-shaped idea — no yard, no grow tent, no bag of substrate to buy — but it's an honoree in a design-and-engineering award program, not a product on a shelf: CES doesn't list a price, ship date, or retailer for it, and it won't be shown publicly until the show floor opens January 6. For anyone who wants to actually grow mushrooms on a counter this winter rather than wait and see, there are two small, well-reviewed kits already doing a simpler version of the same thing.",
+  "sections": [
+    {
+      "heading": "What MYCO-LOOP actually claims to do",
+      "body": "According to its CES Innovation Awards listing, MYCO-LOOP skips the usual pre-made grow block entirely: you feed it kitchen scraps, sensors check the batch, a sealed chamber sterilizes it, and mycelium is added to turn that scrap batch into the substrate. The chamber targets roughly 24°C (75°F) and 85% humidity, and a companion app tracks growth and carries a grow recipe per species — the listing cites 12-16 days for oyster mushrooms, with shiitake and lion's mane taking longer. A multi-stage HEPA and activated-charcoal filtration module is meant to keep a mushroom-growing appliance odorless enough to sit in the open on a kitchen counter, and the spent substrate comes out the other end as compost rather than waste. All of that is the developer's own description — CES honoree status recognizes the design and engineering submission, not independent lab verification, and there's no indication yet of US availability or price.",
+      "products": []
+    },
+    {
+      "heading": "The $16-20 kit that does the simple version today",
+      "body": "Back to the Roots' Organic Mushroom Grow Kit is the closest thing on the market right now to MYCO-LOOP's basic loop, minus the kitchen-scraps-as-input part — it ships with its substrate already inoculated, so there's no scrap prep or sterilization step for you to manage. The box is organic, plant-based soil pre-infused with pearl oyster mushroom spawn; you mist it daily with the included sprayer, and the company's own timeline (echoed by retailer listings) puts harvest at under two weeks, with Target's listing specifying about 10 days. The mini kit measures roughly 7.4 x 4.6 x 3.5 inches and weighs about 2.25 lbs, so it sits on a counter or windowsill without competing for grow-light space with houseplants. It's certified organic, non-GMO, and made in the USA, and the company backs it with a guarantee-to-grow promise.",
+      "products": [
+        {
+          "name": "Back to the Roots Organic Mushroom Grow Kit (Pearl Oyster, Mini)",
+          "blurb": "Pre-inoculated organic soil block plus a spray mister — no substrate prep, no sterilizing. Pearl oyster mushrooms ready in about 10 days with daily misting. Compact footprint (about 7.4 x 4.6 x 3.5 in), suited to a counter or windowsill rather than a grow rack.",
+          "priceNote": "Typically $15-20 depending on retailer; check current pricing on Amazon.",
+          "searchQuery": "Back to the Roots Organic Mushroom Grow Kit Pearl Oyster"
+        }
+      ]
+    },
+    {
+      "heading": "For cooks who want lion's mane or a faster-colonizing pink oyster",
+      "body": "North Spore's 'Spray & Grow' kits are the step up for anyone who wants a specific species rather than whatever a starter kit happens to include. The Pink Oyster version is the beginner-friendliest of the line — reviewers consistently flag it for fast colonization and tolerance of warmer apartment temperatures, which matters if your kitchen counter runs hot near appliances. The Lion's Mane kit takes longer, with roundups citing a 14-21 day harvest window, but it's the one worth the wait for anyone cooking with it — its texture is the reason people grow it at all, closer to crab or lobster than to a button mushroom. Each kit ships as a spray box plus a spray bottle and instructions, at around 4 lbs, and runs roughly $30-35 depending on the species and retailer. Like the Back to the Roots kit, neither needs a grow light or hydroponic reservoir — just a stable room temperature and a daily misting habit.",
+      "products": [
+        {
+          "name": "North Spore Organic Pink Oyster 'Spray & Grow' Mushroom Growing Kit",
+          "blurb": "Beginner-oriented spray-and-grow kit; reviewers note faster colonization and better tolerance of warm indoor temperatures than other oyster varieties. Ships as a spray box and bottle, about 4 lbs.",
+          "priceNote": "Around $30; check current pricing on Amazon.",
+          "searchQuery": "North Spore Organic Pink Oyster Spray and Grow Mushroom Kit"
+        },
+        {
+          "name": "North Spore Organic Lion's Mane 'Spray & Grow' Mushroom Growing Kit",
+          "blurb": "Same spray-and-grow format, longer 14-21 day harvest window. Grown for its seafood-like texture when cooked rather than for speed.",
+          "priceNote": "Around $30-35; check current pricing on Amazon.",
+          "searchQuery": "North Spore Organic Lion's Mane Spray and Grow Mushroom Kit"
+        }
+      ]
+    }
+  ],
+  "conclusion": "MYCO-LOOP is worth watching precisely because it points at the gap apartment mushroom-growing still has: right now, every counter kit on the market starts with substrate someone else already prepared, not the scraps already in your kitchen. Whether that closes the loop at a price and size that fits a small kitchen won't be clear until CES opens in January, and likely not until well after that. In the meantime, a $16-20 oyster kit or a $30 North Spore spray-and-grow gets a working mushroom harvest onto the same counter in under three weeks, with nothing more exotic than a spray bottle and a spot out of direct sun."
+}
