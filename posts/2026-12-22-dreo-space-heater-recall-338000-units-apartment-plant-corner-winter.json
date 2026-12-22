@@ -1,0 +1,32 @@
+{
+  "slug": "2026-12-22-dreo-space-heater-recall-338000-units-apartment-plant-corner-winter",
+  "date": "2026-12-22",
+  "title": "A 338,800-Unit Space Heater Recall Just Landed — And a Lot of Apartment Grow Corners Are Running the Exact Kind of Unit It Covers",
+  "intro": "DREO issued a recall this fall, confirmed through the Consumer Product Safety Commission, covering roughly 338,800 of its DR-HSH015 ceramic space heaters sold in the U.S. (plus about 36,300 more in Canada) — the black, remote-controlled units sold at Costco, Best Buy, Kohl's, Lowe's, Home Depot, and QVC from September 2025 through October 2026 for $70 to $110. DREO has received 17 reports of units overheating and igniting, including three incidents with property damage and one burn injury to a consumer's hand. The recall is specific to units with a manufacture date code of April 2025 through January 2026, printed in YYYY/MM format on a label on the heater's underside, alongside the DR-HSH015 model number. This matters for this site's readers specifically because a small ceramic space heater like this one is a common fix for exactly the problem apartment growers have in winter: a plant corner, grow tent, or seedling shelf that's colder than the rest of the room, especially near a drafty window. If you've got one of these running near your plants to keep them from chilling overnight, it's worth five minutes to check the label before the Christmas week cold snap already forecast for this region arrives.",
+  "sections": [
+    {
+      "heading": "Check your unit before you check anything else",
+      "body": "If you own a DREO DR-HSH015, flip it over and read the date code on the underside label — only units coded 2025/04 through 2026/01 are affected, so a unit outside that window isn't part of this recall even if it's the same model number. If your unit falls in that range, DREO's own guidance is to stop using it and unplug it immediately rather than waiting to see if it acts up. The company is offering a free replacement: owners cut the power cord, photograph the destroyed heater, and file a claim through DREO's recall line (833-820-0887, weekdays 8:30am-6pm ET) or by emailing spaceheater@realtimeresults.net. This isn't a \"monitor it\" recall — overheating-and-ignition is the stated failure mode, and a heater running unattended next to a grow tent, a shelf of plastic nursery pots, or anything with an extension cord nearby is a worse place for that failure to happen than almost anywhere else in an apartment.",
+      "products": []
+    },
+    {
+      "heading": "The better fix for a cold plant corner isn't a space heater at all",
+      "body": "The underlying problem — a seedling shelf or grow tent running colder than the rest of the apartment — is usually a job for localized, thermostat-controlled heat at the plant, not an ambient space heater aimed at the whole corner. A seedling heat mat (VIVOSUN's is widely used and sold as water-resistant for humid grow-tent conditions) sits under trays or pots and warms root zones directly, using a fraction of the wattage of a space heater. Paired with a dual-outlet digital thermostat controller like the Inkbird ITC-308 — which cycles the mat on and off to hold a set temperature rather than running it continuously — you get heat that's both more targeted at what the plants actually need and self-limiting by design, instead of an open heating element pushing hot air into a space with soil, water, and plastic nearby. It's a genuinely different risk profile: a heat mat under a tray can't tip over, doesn't have an exposed heating coil, and draws low enough wattage that it isn't competing with everything else on a single apartment circuit.",
+      "products": [
+        {
+          "name": "VIVOSUN Seedling Heat Mat",
+          "blurb": "A water-resistant mat that sits under seed trays or pots to warm the root zone directly — the targeted alternative to pointing an ambient space heater at a cold grow corner, and the piece actually worth having if winter chill is the problem.",
+          "priceNote": "Check current size and pricing on Amazon.",
+          "searchQuery": "VIVOSUN Seedling Heat Mat"
+        },
+        {
+          "name": "Inkbird ITC-308 Digital Temperature Controller",
+          "blurb": "A dual-outlet thermostat that cycles a heat mat on and off to hold a set temperature, rather than running it continuously — pairs with a seedling heat mat so the heat source is self-limiting instead of an unmonitored space heater.",
+          "priceNote": "Check current pricing on Amazon.",
+          "searchQuery": "Inkbird ITC-308 digital temperature controller dual outlet"
+        }
+      ]
+    }
+  ],
+  "conclusion": "This is the third heating-related recall this site has flagged this winter — an immersion heater and an overloaded power strip earlier in December, now a 338,800-unit space heater recall — and the pattern is the point: ambient heating devices pushed into small, cluttered apartment grow setups keep showing up on recall lists, while purpose-built, thermostat-limited heat for the actual plants doesn't carry the same track record. If a DREO DR-HSH015 in the affected date range is what's keeping your plant corner warm tonight, unplug it and file the claim before the holiday cold front arrives — then replace the job it was doing with a heat mat and a thermostat built to do that job specifically, not a space heater asked to do it as an afterthought."
+}
